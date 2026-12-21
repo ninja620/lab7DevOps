@@ -24,7 +24,7 @@ async def get_user(user_id: int):
 
         return UserInfo(
             id=user.id,
-            name=user.name,
+            name="Wrong name"
             age=user.age,
             male=user.male
         )
